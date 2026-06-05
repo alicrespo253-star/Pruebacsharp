@@ -1,0 +1,5 @@
+C:\Users\alifr\Documents\SharpDevelop Projects\dfdf\dfdf\bin\Debug\dfdf.exe
+C:\Users\alifr\Documents\SharpDevelop Projects\dfdf\dfdf\bin\Debug\dfdf.pdb
+C:\Users\alifr\Documents\SharpDevelop Projects\dfdf\dfdf\obj\Debug\dfdf.csprojResolveAssemblyReference.cache
+C:\Users\alifr\Documents\SharpDevelop Projects\dfdf\dfdf\obj\Debug\dfdf.exe
+C:\Users\alifr\Documents\SharpDevelop Projects\dfdf\dfdf\obj\Debug\dfdf.pdb
